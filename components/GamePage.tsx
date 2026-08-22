@@ -23,10 +23,14 @@ const screenshots = [
 const tags = ["角色扮演", "战棋", "策略", "高自由度", "单机", "三国", "武侠", "像素风"]
 
 const recommendedLinks = [
-  { title: "欧易下载", href: "https://ox.xxmsanguo.com/", icon: "/ouyi-logo.png" },
-  { title: "欧易安卓版下载", href: "https://ox.xxmsanguo.com/anzhuo", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" },
-  { title: "欧易苹果版下载", href: "https://ox.xxmsanguo.com/ios", icon: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
-  { title: "欧易电脑版下载", href: "https://ox.xxmsanguo.com/pc", icon: "/okex-logo-pc.png" }
+  { title: "欧易官方直连", desc: "官方正版 · 极速直连", href: "https://ox.xxmsanguo.com/", icon: "/ouyi-logo.png" },
+  { title: "欧易安卓版下载", desc: "原生APK · 纯净防拦截", href: "https://ox.xxmsanguo.com/anzhuo/", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" },
+  { title: "欧易苹果版下载", desc: "海外ID · 官方正版", href: "https://ox.xxmsanguo.com/pingguo/", icon: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+  { title: "欧易电脑桌面版", desc: "多屏看盘 · 超低延迟", href: "https://ox.xxmsanguo.com/diannao/", icon: "/okex-logo-pc.png" },
+  { title: "欧易网页在线版", desc: "免安装 · 极速交易", href: "https://ox.xxmsanguo.com/wangye/", icon: "/ouyi-logo.png" },
+  { title: "新手安全注册", desc: "20%返佣 · 新手盲盒", href: "https://ox.xxmsanguo.com/zhuce/", icon: "/ouyi-logo.png" },
+  { title: "安全登录入口", desc: "2FA验证 · 异常排错", href: "https://ox.xxmsanguo.com/denglu/", icon: "/ouyi-logo.png" },
+  { title: "OKX新手教程", desc: "从零买币 · 资金划转", href: "https://ox.xxmsanguo.com/xinshou-jiaocheng/", icon: "/ouyi-logo.png" }
 ]
 
 const gameDownloadLinks = {
@@ -50,7 +54,7 @@ function HeroRecommendedLinks() {
             </div>
             <div className="min-w-0 w-full">
               <div className="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand line-clamp-2">{item.title}</div>
-              <div className="text-xs text-gray-400 mt-1 leading-tight">官方正版 · 安全下载</div>
+              <div className="text-xs text-gray-400 mt-1 leading-tight">{item.desc}</div>
             </div>
           </a>
         ))}
@@ -384,20 +388,44 @@ export default function GamePage() {
         </div>
 
         {/* Footer */}
-        <footer className="mt-12 py-8 text-center text-gray-400 text-xs border-t border-gray-200 space-y-3">
-          <div className="flex flex-wrap justify-center items-center gap-3 text-xs text-gray-500">
-            <span className="font-bold text-gray-700">友情推荐：</span>
-            <a href="https://ox.xxmsanguo.com/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">欧意OKX安全直连</a>
-            <span>•</span>
-            <a href="https://ox.xxmsanguo.com/diannao/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">欧易电脑版下载</a>
-            <span>•</span>
-            <a href="https://ox.xxmsanguo.com/app/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">欧意手机APP下载</a>
-            <span>•</span>
-            <a href="https://ox.xxmsanguo.com/xinshou-jiaocheng/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">OKX新手教程中心</a>
-            <span>•</span>
-            <a href="https://ox.xxmsanguo.com/zhuce/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">安全注册开户</a>
+        <footer className="mt-12 py-8 text-center text-gray-400 text-xs border-t border-gray-200 space-y-4">
+          <div className="max-w-4xl mx-auto space-y-2 text-xs text-gray-500">
+            <div className="flex flex-wrap justify-center items-center gap-2.5">
+              <span className="font-bold text-gray-700">客户端下载：</span>
+              <a href="https://ox.xxmsanguo.com/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">官方安全直连</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/diannao/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">电脑桌面版</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/anzhuo/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">安卓版APK下载</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/pingguo/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">苹果版iOS安装</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/anzhuangbao/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">安装包校验</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/xiazai/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">下载大厅</a>
+            </div>
+            <div className="flex flex-wrap justify-center items-center gap-2.5">
+              <span className="font-bold text-gray-700">交易与开户：</span>
+              <a href="https://ox.xxmsanguo.com/wangye/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">网页在线版</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/zhuce/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">新手安全注册</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/denglu/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">安全登录入口</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/zhongwen/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">中文版设置</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/guanwang/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">官方备用通道</a>
+            </div>
+            <div className="flex flex-wrap justify-center items-center gap-2.5">
+              <span className="font-bold text-gray-700">实操与风控：</span>
+              <a href="https://ox.xxmsanguo.com/xinshou-jiaocheng/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">新手入门教程</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/ouyiokx-c2c-chujin-fangdongka-shizhan-paicu-jiaocheng/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">C2C出金防冻</a>
+              <span>•</span>
+              <a href="https://ox.xxmsanguo.com/ouyiokx-heyue-qiangping-baozhengjin-jisuan-shizhan-zhinan/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">合约强平风控</a>
+            </div>
           </div>
-          <p>© 2026 小虾米三国. All Rights Reserved. | 沪ICP备 20260000号-1</p>
+          <p className="pt-2 border-t border-gray-100">© 2026 小虾米三国. All Rights Reserved. | 沪ICP备 20260000号-1</p>
         </footer>
       </div>
 
