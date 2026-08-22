@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="giftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="22" fill="url(#giftGrad)"/>
+  <!-- Gift box body -->
+  <rect x="12" y="21" width="24" height="17" rx="3" fill="#FFFFFF"/>
+  <!-- Gift box lid -->
+  <rect x="10" y="16" width="28" height="6" rx="2" fill="#FEF3C7"/>
+  <!-- Vertical Ribbon -->
+  <rect x="22" y="16" width="4" height="22" fill="#DC2626"/>
+  <!-- Ribbon Bow -->
+  <path d="M22 16c-3-4-8-3-8 0s5 4 8 4M26 16c3-4 8-3 8 0s-5 4-8 4" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

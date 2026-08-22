@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="webGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="22" fill="url(#webGrad)"/>
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <path d="M8 24h32M24 8a22 22 0 0 1 0 32M24 8a22 22 0 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>

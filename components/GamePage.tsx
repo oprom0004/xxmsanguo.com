@@ -27,10 +27,10 @@ const recommendedLinks = [
   { title: "欧易安卓版下载", desc: "原生APK · 纯净防拦截", href: "https://ox.xxmsanguo.com/anzhuo/", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" },
   { title: "欧易苹果版下载", desc: "海外ID · 原装正版", href: "https://ox.xxmsanguo.com/pingguo/", icon: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
   { title: "欧易电脑桌面版", desc: "多屏看盘 · 超低延迟", href: "https://ox.xxmsanguo.com/diannao/", icon: "/okex-logo-pc.png" },
-  { title: "欧易网页在线版", desc: "免安装 · 极速交易", href: "https://ox.xxmsanguo.com/wangye/", icon: "/ouyi-logo.png" },
-  { title: "新手安全注册", desc: "20%返佣 · 新手盲盒", href: "https://ox.xxmsanguo.com/zhuce/", icon: "/ouyi-logo.png" },
-  { title: "安全登录入口", desc: "2FA验证 · 异常排错", href: "https://ox.xxmsanguo.com/denglu/", icon: "/ouyi-logo.png" },
-  { title: "OKX新手教程", desc: "从零买币 · 资金划转", href: "https://ox.xxmsanguo.com/xinshou-jiaocheng/", icon: "/ouyi-logo.png" }
+  { title: "欧易网页在线版", desc: "免安装 · 极速交易", href: "https://ox.xxmsanguo.com/wangye/", icon: "/icons/web.svg" },
+  { title: "新手安全注册", desc: "20%返佣 · 新手盲盒", href: "https://ox.xxmsanguo.com/zhuce/", icon: "/icons/gift.svg" },
+  { title: "安全登录入口", desc: "2FA验证 · 异常排错", href: "https://ox.xxmsanguo.com/denglu/", icon: "/icons/shield-lock.svg" },
+  { title: "OKX新手教程", desc: "从零买币 · 资金划转", href: "https://ox.xxmsanguo.com/xinshou-jiaocheng/", icon: "/icons/book-tutorial.svg" }
 ]
 
 const gameDownloadLinks = {
@@ -49,8 +49,8 @@ function HeroRecommendedLinks() {
             href={item.href}
             className="group flex flex-col items-center text-center gap-2 cursor-pointer hover:bg-gray-50 p-3 rounded-lg transition-colors border border-gray-100 min-h-[116px] md:min-h-[124px]"
           >
-            <div className="w-11 h-11 flex-shrink-0 bg-white rounded-full overflow-hidden border border-gray-200 p-1 flex items-center justify-center">
-              <Image src={item.icon} alt={item.title} width={24} height={24} className="object-contain" />
+            <div className="w-11 h-11 flex-shrink-0 bg-white rounded-full overflow-hidden border border-gray-200 p-1.5 flex items-center justify-center shadow-xs">
+              <Image src={item.icon} alt={item.title} width={26} height={26} className="object-contain" />
             </div>
             <div className="min-w-0 w-full">
               <div className="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand line-clamp-2">{item.title}</div>
@@ -64,6 +64,8 @@ function HeroRecommendedLinks() {
 }
 
 function FloatingQuickLinks() {
+  // 悬浮栏仅展示前 4 个最核心的下载与直达入口，防止手机端过长遮挡
+  const topLinks = recommendedLinks.slice(0, 4);
   return (
     <div className="fixed right-3 bottom-24 md:right-6 md:bottom-8 z-40 flex flex-col gap-2">
       <button
@@ -75,7 +77,7 @@ function FloatingQuickLinks() {
       >
         <ArrowUp size={20} />
       </button>
-      {recommendedLinks.map((item) => (
+      {topLinks.map((item) => (
         <a
           key={item.href}
           href={item.href}

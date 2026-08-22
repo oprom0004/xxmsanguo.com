@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bookGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="22" fill="url(#bookGrad)"/>
+  <!-- Open Book -->
+  <path d="M12 16a4 4 0 0 1 4-4h8v22h-8a4 4 0 0 0-4 4V16z" fill="#FFFFFF"/>
+  <path d="M36 16a4 4 0 0 0-4-4h-8v22h8a4 4 0 0 1 4 4V16z" fill="#EDE9FE"/>
+  <!-- Lines in Book -->
+  <path d="M16 18h5M16 23h5M27 18h5M27 23h5" stroke="#6D28D9" stroke-width="2" stroke-linecap="round"/>
+</svg>
