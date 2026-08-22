@@ -1,10 +1,10 @@
 export const dynamic = 'force-static'
 
 const ouyiUrls = [
-  'https://ouyi.xxmsanguo.com/',
-  'https://ouyi.xxmsanguo.com/anzhuo',
-  'https://ouyi.xxmsanguo.com/ios',
-  'https://ouyi.xxmsanguo.com/pc',
+  'https://ox.xxmsanguo.com/',
+  'https://ox.xxmsanguo.com/anzhuo',
+  'https://ox.xxmsanguo.com/ios',
+  'https://ox.xxmsanguo.com/pc',
 ]
 
 export function GET() {

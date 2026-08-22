@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     images: ['/okx-banner.png'],
   },
   alternates: {
-    canonical: 'https://ouyi.xxmsanguo.com/',
+    canonical: 'https://ox.xxmsanguo.com/',
   },
 }
 

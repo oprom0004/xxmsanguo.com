@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
         },
         sitemap: [
             'https://xxmsanguo.com/sitemap.xml',
-            'https://ouyi.xxmsanguo.com/ouyi-sitemap.xml',
+            'https://ox.xxmsanguo.com/ouyi-sitemap.xml',
         ],
     }
 }

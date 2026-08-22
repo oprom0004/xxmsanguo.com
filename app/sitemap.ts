@@ -4,7 +4,7 @@ export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://xxmsanguo.com'
-    const ouyiUrl = 'https://ouyi.xxmsanguo.com'
+    const ouyiUrl = 'https://ox.xxmsanguo.com'
 
     return [
         {

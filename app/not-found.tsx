@@ -1,4 +1,3 @@
-
 import Link from 'next/link'
 import { Metadata } from 'next'
 
@@ -31,7 +30,7 @@ export default function NotFound() {
                         返回首页
                     </Link>
                     <Link
-                        href="https://ouyi.xxmsanguo.com/"
+                        href="https://ox.xxmsanguo.com/"
                         className="block w-full py-3 px-4 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-xl font-bold transition-colors"
                     >
                         前往下载中心
