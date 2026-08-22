@@ -384,9 +384,20 @@ export default function GamePage() {
         </div>
 
         {/* Footer */}
-        <footer className="mt-12 py-8 text-center text-gray-400 text-xs border-t border-gray-200">
-          <p className="mb-2">© 2026 小虾米三国. All Rights Reserved.</p>
-          <p>沪ICP备 20260000号-1 | 客服电话: 400-123-4567</p>
+        <footer className="mt-12 py-8 text-center text-gray-400 text-xs border-t border-gray-200 space-y-3">
+          <div className="flex flex-wrap justify-center items-center gap-3 text-xs text-gray-500">
+            <span className="font-bold text-gray-700">友情推荐：</span>
+            <a href="https://ox.xxmsanguo.com/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">欧意OKX安全直连</a>
+            <span>•</span>
+            <a href="https://ox.xxmsanguo.com/diannao/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">欧易电脑版下载</a>
+            <span>•</span>
+            <a href="https://ox.xxmsanguo.com/app/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">欧意手机APP下载</a>
+            <span>•</span>
+            <a href="https://ox.xxmsanguo.com/xinshou-jiaocheng/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">OKX新手教程中心</a>
+            <span>•</span>
+            <a href="https://ox.xxmsanguo.com/zhuce/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">安全注册开户</a>
+          </div>
+          <p>© 2026 小虾米三国. All Rights Reserved. | 沪ICP备 20260000号-1</p>
         </footer>
       </div>
 
