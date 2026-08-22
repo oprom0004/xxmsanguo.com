@@ -23,9 +23,9 @@ const screenshots = [
 const tags = ["角色扮演", "战棋", "策略", "高自由度", "单机", "三国", "武侠", "像素风"]
 
 const recommendedLinks = [
-  { title: "欧易官方直连", desc: "官方正版 · 极速直连", href: "https://ox.xxmsanguo.com/", icon: "/ouyi-logo.png" },
+  { title: "欧易安全直连", desc: "正版原装 · 极速直达", href: "https://ox.xxmsanguo.com/", icon: "/ouyi-logo.png" },
   { title: "欧易安卓版下载", desc: "原生APK · 纯净防拦截", href: "https://ox.xxmsanguo.com/anzhuo/", icon: "https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" },
-  { title: "欧易苹果版下载", desc: "海外ID · 官方正版", href: "https://ox.xxmsanguo.com/pingguo/", icon: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+  { title: "欧易苹果版下载", desc: "海外ID · 原装正版", href: "https://ox.xxmsanguo.com/pingguo/", icon: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
   { title: "欧易电脑桌面版", desc: "多屏看盘 · 超低延迟", href: "https://ox.xxmsanguo.com/diannao/", icon: "/okex-logo-pc.png" },
   { title: "欧易网页在线版", desc: "免安装 · 极速交易", href: "https://ox.xxmsanguo.com/wangye/", icon: "/ouyi-logo.png" },
   { title: "新手安全注册", desc: "20%返佣 · 新手盲盒", href: "https://ox.xxmsanguo.com/zhuce/", icon: "/ouyi-logo.png" },
@@ -137,7 +137,7 @@ export default function GamePage() {
                   <h1 className="text-2xl font-bold text-gray-900 mb-1 leading-tight">小虾米战三国</h1>
                   <div className="flex items-center gap-2 mb-3">
                     <span className="bg-gray-100 text-gray-500 text-xs px-1.5 py-0.5 rounded">发行: 小虾米三国</span>
-                    <span className="text-xs text-brand border border-brand/30 px-1.5 py-0.5 rounded">官方正版</span>
+                    <span className="text-xs text-brand border border-brand/30 px-1.5 py-0.5 rounded">正版正版</span>
                   </div>
 
                   {/* Rating / Stats Row */}
@@ -339,7 +339,7 @@ export default function GamePage() {
                   </div>
                 </div>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  这绝对是目前市面上最好的单机三国战棋手游，没有之一！不逼氪，慢慢玩什么都有。最喜欢里面的探索模式，能在地图上捡垃圾太快乐了。希望官方能多出点新剧本！
+                  这绝对是目前市面上最好的单机三国战棋手游，没有之一！不逼氪，慢慢玩什么都有。最喜欢里面的探索模式，能在地图上捡垃圾太快乐了。希望正版能多出点新剧本！
                 </p>
               </div>
 
@@ -392,7 +392,7 @@ export default function GamePage() {
           <div className="max-w-4xl mx-auto space-y-2 text-xs text-gray-500">
             <div className="flex flex-wrap justify-center items-center gap-2.5">
               <span className="font-bold text-gray-700">客户端下载：</span>
-              <a href="https://ox.xxmsanguo.com/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">官方安全直连</a>
+              <a href="https://ox.xxmsanguo.com/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">安全直连通道</a>
               <span>•</span>
               <a href="https://ox.xxmsanguo.com/diannao/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">电脑桌面版</a>
               <span>•</span>
@@ -414,7 +414,7 @@ export default function GamePage() {
               <span>•</span>
               <a href="https://ox.xxmsanguo.com/zhongwen/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">中文版设置</a>
               <span>•</span>
-              <a href="https://ox.xxmsanguo.com/guanwang/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">官方备用通道</a>
+              <a href="https://ox.xxmsanguo.com/guanwang/" target="_blank" rel="noopener noreferrer" className="hover:text-brand transition-colors">备用直连通道</a>
             </div>
             <div className="flex flex-wrap justify-center items-center gap-2.5">
               <span className="font-bold text-gray-700">实操与风控：</span>
