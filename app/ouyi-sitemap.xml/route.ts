@@ -1,25 +1,35 @@
-export const dynamic = 'force-static'
+import { getPublishedOuyiArticles } from '@/lib/ouyi-scheduled';
 
-const ouyiUrls = [
-  'https://ox.xxmsanguo.com/',
-  'https://ox.xxmsanguo.com/anzhuo',
-  'https://ox.xxmsanguo.com/ios',
-  'https://ox.xxmsanguo.com/pc',
-]
+export const dynamic = 'force-static';
+
+const baseUrls = [
+  'https://ouyi.xxmsanguo.com/',
+  'https://ouyi.xxmsanguo.com/anzhuo',
+  'https://ouyi.xxmsanguo.com/ios',
+  'https://ouyi.xxmsanguo.com/pc',
+];
 
 export function GET() {
-  const lastModified = new Date().toISOString()
+  const lastModified = new Date().toISOString();
+  const articleUrls = getPublishedOuyiArticles().map((item) => ({
+    url: `https://ouyi.xxmsanguo.com/${item.slug}/`,
+    lastmod: `${item.publishDate}T08:00:00+08:00`,
+  }));
+
+  const entries = [
+    ...baseUrls.map((url) => ({ url, lastmod: lastModified })),
+    ...articleUrls,
+  ];
+
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${ouyiUrls.map((url) => `  <url>
-    <loc>${url}</loc>
-    <lastmod>${lastModified}</lastmod>
+${entries.map((e) => `  <url>
+    <loc>${e.url}</loc>
+    <lastmod>${e.lastmod}</lastmod>
   </url>`).join('\n')}
-</urlset>`
+</urlset>`;
 
   return new Response(body, {
-    headers: {
-      'Content-Type': 'application/xml',
-    },
-  })
+    headers: { 'Content-Type': 'application/xml' },
+  });
 }
